@@ -1,0 +1,121 @@
+{
+ "rewrites": [
+  {
+   "source": "/ads.txt",
+   "destination": "/api/public?fn=adstxt"
+  },
+  {
+   "source": "/article/:id",
+   "destination": "/api/public?fn=article&id=:id"
+  },
+  {
+   "source": "/api/admin-users",
+   "destination": "/api/admin?fn=admin-users"
+  },
+  {
+   "source": "/api/people",
+   "destination": "/api/admin?fn=people"
+  },
+  {
+   "source": "/api/storage-admin",
+   "destination": "/api/admin?fn=storage-admin"
+  },
+  {
+   "source": "/api/firebase-admin",
+   "destination": "/api/admin?fn=firebase-admin"
+  },
+  {
+   "source": "/api/health",
+   "destination": "/api/admin?fn=health"
+  },
+  {
+   "source": "/api/keywords",
+   "destination": "/api/ai?fn=keywords"
+  },
+  {
+   "source": "/api/paraphrase",
+   "destination": "/api/ai?fn=paraphrase"
+  },
+  {
+   "source": "/api/country",
+   "destination": "/api/public?fn=country"
+  },
+  {
+   "source": "/api/fbconfig",
+   "destination": "/api/public?fn=fbconfig"
+  },
+  {
+   "source": "/api/linkcheck",
+   "destination": "/api/public?fn=linkcheck"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "SAMEORIGIN"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    },
+    {
+     "key": "Permissions-Policy",
+     "value": "camera=(self), microphone=(self), geolocation=()"
+    },
+    {
+     "key": "Strict-Transport-Security",
+     "value": "max-age=31536000; includeSubDomains"
+    },
+    {
+     "key": "Content-Security-Policy",
+     "value": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+    }
+   ]
+  },
+  {
+   "source": "/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    },
+    {
+     "key": "Service-Worker-Allowed",
+     "value": "/"
+    }
+   ]
+  },
+  {
+   "source": "/manifest.json",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/manifest+json"
+    }
+   ]
+  }
+ ],
+ "cleanUrls": true,
+ "functions": {
+  "api/ai.js": {
+   "maxDuration": 30
+  },
+  "api/apps.js": {
+   "maxDuration": 30
+  }
+ },
+ "redirects": [
+  {
+   "source": "/(package.json)",
+   "destination": "/",
+   "permanent": false
+  }
+ ]
+}
