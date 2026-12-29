@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI AppAdvice: How to Use</title>
+<meta name="claude:search" content="AI AppAdvice is a step-by-step tutorial site for an AI growth platform. It shows content creators, app developers, AI agent developers and website owners how to get organic reach on YouTube, TikTok, Facebook, Vimeo and Dailymotion, the app stores and search engines. Clean documentation-style layout with a sidebar and numbered guides.">
+<style>
+:root{--bg:#fafaf7;--card:#fff;--text:#14171c;--muted:#5d6572;--line:#e6e6e0;--accent:#4f46e5;--accent-soft:#eceafd;--free:#0f766e;--free-bg:#dcf5f1;--mem:#b45309;--mem-bg:#fdf0d9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1115;--card:#171a21;--text:#eceef2;--muted:#9aa3b2;--line:#272b35;--accent:#8b84ff;--accent-soft:#232048;--free:#5eead4;--free-bg:#12302d;--mem:#fbbf24;--mem-bg:#33270e}}
+:root[data-theme="dark"]{--bg:#0f1115;--card:#171a21;--text:#eceef2;--muted:#9aa3b2;--line:#272b35;--accent:#8b84ff;--accent-soft:#232048;--free:#5eead4;--free-bg:#12302d;--mem:#fbbf24;--mem-bg:#33270e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:28px 20px 8px;max-width:980px;margin:0 auto}
+.brand{font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.brand span{color:var(--accent)}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:14px 0 8px;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:640px;margin:0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:18px}
+.tabs{max-width:980px;margin:0 auto;display:flex;gap:6px;padding:10px 20px;overflow-x:auto}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 14px;border-radius:999px;font:inherit;font-size:.92rem;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+main{max-width:980px;margin:0 auto;padding:24px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:18px}
+.card h2{margin:0 0 4px;font-size:1.25rem;letter-spacing:-.01em}
+.card p.sub{margin:0 0 14px;color:var(--muted)}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+li{counter-increment:s;display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+li:first-child{border-top:0}
+li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.85rem;display:grid;place-items:center;margin-top:1px}
+.b{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.b.f{background:var(--free-bg);color:var(--free)}.b.m{background:var(--mem-bg);color:var(--mem)}
+.note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:.93rem;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.grid div{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+.grid b{display:block;margin-bottom:2px}
+.grid span{color:var(--muted);font-size:.92rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:11px 20px;border-radius:999px}
+.btn:hover{opacity:.9}
+body{padding-bottom:84px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;justify-content:center;padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.bar .btn{margin:0;width:100%;max-width:420px;text-align:center}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">AI <span>AppAdvice</span></div>
+  <h1>Grow your reach organically, step by step.</h1>
+  <p class="lead">Choose your path below. Follow each step exactly as written. <b>Subscribed members are guaranteed 100K+ visits or views.</b> Free members are not guaranteed any result.</p>
+</header>
+<nav><div class="tabs" role="tablist" id="tabs"></div></nav>
+<main id="main"></main>
+<div class="bar"><a class="btn" id="home" href="#" target="_top">Get Started / Skip to Home Page</a></div>
+<footer>© AI AppAdvice. <span class="b f">Free</span> = available to all users &nbsp; <span class="b m">Members</span> = subscribed members only</footer>
+<script>
+var ABOUT_URL='https://www.aiappadvice.top'; /* replace with your real About page link */
+var FAQ_URL='https://www.aiappadvice.top/about#faq'; /* replace with your real FAQ link */
+var PRICES_URL='https://www.aiappadvice.top/about#pricing'; /* replace with your real Prices link */
+var HOME_URL='https://www.aiappadvice.top'; /* replace with your real home page link */
+var F='<span class="b f">Free</span>',M='<span class="b m">Members</span>';
+var D=[
+{id:"start",t:"Start here",c:[
+{h:"Welcome to AI AppAdvice",s:"One system, four ways to grow.",grid:[
+["Content Creators","Boost organic views on YouTube, TikTok, Facebook, Vimeo and Dailymotion."],
+["App Developers","Rank higher in store searches, gain reviews and get more downloads."],
+["AI Agent Developers","List or advertise your AI agent or website cheaply."],
+["Website Developers","Get keywords and backlinks for better organic search."]],
+note:"<b>Our guarantee:</b> only <b>subscribed members</b> are guaranteed results of <b>100K+ visits or views</b>, provided they follow the instructions exactly as given. If the result is not delivered, you get a refund. <b>Free members are not guaranteed any result.</b>"},
+{h:"Members-only: quick, guaranteed results",s:"Available to subscribed members only. Not included in the free plan.",grid:[
+["Daily organic visits","Up to 50K+ organic visits every day."],
+["Yearly organic visits","Up to 500K+ organic visits every year."],
+["Speed","Quick, guaranteed results for members who follow the instructions exactly."],
+["Free members","Not included. Free results are slow and not guaranteed."]],
+note:"<b>Only subscribed members</b> receive quick, guaranteed results. Subscribe to unlock them."},
+{h:"Free and Members plans",s:"What each plan includes.",grid:[
+["Free (no guarantee)","Three free hashtags and free keywords. They keep your content relevant, but expect few visitors per day. Results can take months and are not guaranteed."],
+["Members (100K+ guaranteed)","Guaranteed 100K+ visits or views when instructions are followed, or you are refunded. Includes full optimized hashtags, scheduled free promotion, keyword generation, backlinks and ongoing marketing."]]}]},
+
+{id:"creators",t:"Content Creators",c:[
+{h:"Optimize and promote your video",s:"Works for YouTube (links and Shorts), Facebook (Reels and web links), TikTok, Vimeo and Dailymotion.",steps:[
+"Open the <b>Content Creators</b> tab.",
+"Paste your video link: YouTube link, YouTube Shorts link, Facebook Reel link, Facebook web link, TikTok web link, Vimeo link or Dailymotion link.",
+"Paste the video description exactly as it appears on the platform.",
+"Choose your video <b>category</b>.",
+"<b>Choose your hashtags. This is the most important step for organic visits.</b> "+M+" Select and copy all the optimized hashtags the system provides to reach your target audience with ease. "+F+" Copy the three free hashtags. They keep your content relevant, but bring few visitors per day, and the effect can take months.",
+"Set the promotion date on which the video should receive extra reach. "+M+" Choose your own date, or leave it to the system to run promotion until your subscription ends.",
+"Click <b>Publish to Feed</b>.",
+"Click <b>Preview</b> to confirm that everything is synchronized."],
+note:"Want to make better videos? Read the <b>Advice</b> tab for production tips."},
+{h:"Choosing hashtags: the key to organic reach",s:"Follow these PR best practices when selecting from the system's list.",steps:[
+"<b>Mix three levels:</b> a few broad hashtags for reach, several niche hashtags for your exact audience, and one branded hashtag unique to you.",
+"<b>Match the video.</b> Only choose hashtags that describe what is truly in the content. Irrelevant tags reduce trust and reach.",
+"<b>Be selective.</b> Quality beats quantity. Use the system's strongest picks rather than copying everything blindly.",
+"<b>Place them correctly.</b> Paste them in the description or first comment, as each platform allows.",
+"<b>Stay consistent.</b> Use a similar core set across your videos so platforms learn your topic.",
+"<b>Refresh regularly.</b> Trends change, so return to the system for updated hashtags each time you post."]}]},
+
+{id:"agents",t:"AI Agents",c:[
+{h:"List or advertise your AI agent or website",s:"The system finds people who need your service and notifies them.",steps:[
+"Open the <b>Developers</b> page.",
+"Choose <b>List / Advertise AI Agent / Website</b>.",
+"Enter all the details requested.",
+"Choose the <b>category</b> that matches your agent or website. A precise category helps the system match you with the right people. Add the keywords or tags that describe what you offer.",
+"Click <b>Publish</b>.",
+"The system searches for people who need your services and notifies them."]}]},
+
+{id:"websites",t:"Websites (SEO)",c:[
+{h:"Get more organic website visits",s:"Keywords, metadata and backlinks.",steps:[
+"Open the <b>Developers</b> page and go to the website section.",
+"Choose <b>Short-tail</b> and <b>Long-tail</b> keywords.",
+"In each tab, enter Competitor 1, Competitor 2 and Competitor 3, and describe what each one does or offers. Do not enter URLs.",
+"In the last tab, enter your website agenda (its main purpose).",
+"Click <b>Choose</b> and copy the free keywords. "+F,
+"Paste them into your website metadata.",
+"Generate optimized short-tail and long-tail keywords for faster organic search. "+M,
+"The system generates backlinks from relevant articles in your category to boost organic visits. "+M],
+note:"<b>Tip:</b> use short-tail keywords for broad reach and long-tail keywords for visitors who are ready to act. Place your main keyword in the page title and description."}]},
+
+{id:"apps",t:"App Developers",c:[
+{h:"Launch and advertise your app",s:"Earn more reviews, rank higher in store searches and get more downloads.",steps:[
+"Open the <b>Developers</b> tab.",
+"Choose <b>Launch / Advertise App</b>.",
+"Fill in all the required fields, and choose your <b>store keywords</b> carefully. Use words people actually type when searching for apps like yours.",
+"Set a promotion date, or leave it to the system to market your app for as long as it is live on the store.",
+"Click <b>Publish</b>."],
+note:"<b>Important:</b> each account is for one app store only. If the system detects apps from different stores mixed in one account, the account can be terminated. Subscription is one-time and includes free advertising. If you publish on several stores, open a separate account for each."}]},
+
+{id:"camera",t:"Smart Camera",c:[
+{h:"Record with the Smart Camera",s:"Set your recording window.",steps:[
+"Open the <b>Smart Camera</b>.",
+"Set the <b>start time</b> of your recording.",
+"Set the <b>end time</b> of your recording.",
+"Start recording. It runs automatically within the times you set."]},
+{h:"Turn a video into a series",s:"Split one long video into episodes.",steps:[
+"Open the <b>Developers</b> section.",
+"Upload your video and choose the series option.",
+"Set the time of each episode. The system splits the video into clips.",
+"Download your clips."]}]},
+
+{id:"tools",t:"Other Tools",c:[
+{h:"Editor, Voice Studio and more",s:"One place to learn every tool.",steps:[
+"Open the <b>Developers</b> tab.",
+"Find <b>Voice Studio</b>.",
+"Click the <b>How to use everything</b> button beside it.",
+"Follow the guide for each tool, including the Editor."],btn:true}]}
+];
+var tabs=document.getElementById('tabs'),main=document.getElementById('main');
+function show(id){
+ var s=D.find(function(x){return x.id===id})||D[0];
+ Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute('aria-selected',b.dataset.id===s.id)});
+ main.innerHTML=s.c.map(function(c){
+  var h='<section class="card"><h2>'+c.h+'</h2><p class="sub">'+c.s+'</p>';
+  if(c.steps)h+='<ol>'+c.steps.map(function(x){return'<li><div>'+x+'</div></li>'}).join('')+'</ol>';
+  if(c.grid)h+='<div class="grid">'+c.grid.map(function(g){return'<div><b>'+g[0]+'</b><span>'+g[1]+'</span></div>'}).join('')+'</div>';
+  if(c.btn)h+='<div class="btns"><a class="btn" href="'+ABOUT_URL+'" target="_top">Read more about us</a><a class="btn" href="'+FAQ_URL+'" target="_top">FAQ</a><a class="btn" href="'+PRICES_URL+'" target="_top">Prices</a></div>';
+  if(c.note)h+='<div class="note">'+c.note+'</div>';
+  return h+'</section>'}).join('');
+ window.scrollTo(0,0);
+}
+D.forEach(function(s){var b=document.createElement('button');b.textContent=s.t;b.dataset.id=s.id;b.setAttribute('role','tab');
+ b.onclick=function(){try{location.hash=s.id}catch(e){}show(s.id)};tabs.appendChild(b)});
+window.addEventListener('hashchange',function(){show(location.hash.slice(1))});
+show(location.hash.slice(1));
+document.getElementById('home').href=HOME_URL;
+</script>
+</body>
+</html>
