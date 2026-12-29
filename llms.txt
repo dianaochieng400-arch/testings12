@@ -1,0 +1,25 @@
+# AI AppAdvice
+
+> AI AppAdvice is an all-in-one AI platform for creating content, launching apps and AI agents, growing on social media, SEO and marketing automation, and detecting AI-generated threats. Four yearly plans from $100 a year.
+
+## Key pages
+- [Home](https://www.aiappadvice.top/): overview, features, pricing and FAQ
+- [Templates](https://www.aiappadvice.top/templates): trending video templates
+- [Download](https://www.aiappadvice.top/download): apps for every platform
+- [Blog](https://www.aiappadvice.top/blog): guides and tutorials
+
+## Plans (all billed yearly)
+- Content Creators ($100 per year): social media marketing. Auto Reels (up to 30 seconds), AI editor with all tools, image editor, avatar studio, voice studio, social media SEO links (up to 5), 10+ trending hashtags, live streaming, downloads up to 4K, AI camera, images to video, text and image to animation
+- App Developers ($150 per year): launch Android apps on Google Play and iOS/iPad apps on the Apple App Store
+- AI Agents ($200 per year): launch and market AI agents
+- Go AI ($2,500 per year, regular price $50,000): everything in Content Creators plus fully automated SEO, backlinks, competitor alerts, AI Antivirus, free AI marketing (Google Ads, email marketing and AI agent search), trending-topic articles and social posts, results tracking, Local SEO, digital PR, e-commerce and programmatic SEO, up to 10 websites and 10 seats
+
+## AI Antivirus (included in Go AI)
+- Detects AI-generated threats: changing malware, phishing and scam messages, deepfakes
+- Real-time scanning, behaviour watch, automatic quarantine and clean-up, plain-English alerts and weekly report
+- Website Guard scans up to 10 websites for hacks and spam links
+- Page: https://www.aiappadvice.top/#antivirus
+
+## Common questions answered on the home page
+- AI marketing platforms and tools, AI content creation, AI SEO and keyword research, AI agents and autonomous marketing, small business and startup marketing, AI social media management, cost and affordability, alternatives to agencies
+- Page: https://www.aiappadvice.top/#ai-marketing-answers

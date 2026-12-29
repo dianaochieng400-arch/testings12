@@ -1,0 +1,33 @@
+# robots.txt for AI AppAdvice. Place at the root: https://www.aiappadvice.top/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /account/
+Disallow: /api/
+Disallow: /subscribe
+Disallow: /*?noredirect=
+
+# AI search and answer engines: allowed so AI AppAdvice can be found and cited
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.aiappadvice.top/sitemap.xml
+Sitemap: https://www.aiappadvice.top/sitemap-pages.xml
